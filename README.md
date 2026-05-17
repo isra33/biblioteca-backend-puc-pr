@@ -213,12 +213,6 @@ Password: gerada automaticamente no terminal ao iniciar a aplicação
 
 # Executando o projeto
 
-## Clonar o projeto
-
-```bash
-git clone URL_DO_REPOSITORIO
-```
-
 ---
 
 ## Executar aplicação
