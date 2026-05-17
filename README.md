@@ -318,7 +318,7 @@ DELETE /api/livros/{livroId}/autor
 Link do vídeo:
 
 ```text
-COLE_AQUI_O_LINK_DO_VIDEO
+https://www.youtube.com/watch?v=SyVMttTiAbQ
 ```
 
 ---
